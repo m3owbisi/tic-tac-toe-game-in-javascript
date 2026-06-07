@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+/* // <uniquifier>: Use a unique and descriptive class name */
+/* // <weight>: Use a value from 200 to 800 */
+body {
+  background-color: #8661c1;
+  text-align: center;
+}
+.game-container {
+  height: 70vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  padding: 1rem;
+}
+.game-div {
+  height: 70vmin;
+  width: 70vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2vmin;
+}
+.box {
+  height: 20vmin;
+  width: 20vmin;
+  border-radius: 1rem;
+  border: 5px solid #2e294e;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+  font-size: 10vmin;
+  color: #4b5267;
+  background-color: whitesmoke;
+}
+#reset-game,
+#new-game {
+  margin-top: 1rem;
+  padding: 1rem;
+  font-size: 1rem;
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  background-color: whitesmoke;
+  color: #2e294e;
+  border-radius: 1rem;
+  border: 5px solid #2e294e;
+}
+#heading {
+  font-size: 50px;
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+}
+#result {
+  font-size: 30px;
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 250;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+}
+.hide {
+  display: none;
+}
